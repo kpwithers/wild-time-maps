@@ -1,0 +1,4 @@
+pack/
+*.pmtiles
+*.geojson
+__pycache__/

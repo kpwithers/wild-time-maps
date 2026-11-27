@@ -1,0 +1,131 @@
+name: Build map packs
+
+# Builds offline map packs for the regions in regions.json, publishes each as a release
+# (<region>-<date>), then refreshes packs.json, which the app reads to offer downloads.
+
+on:
+  workflow_dispatch:
+    inputs:
+      region:
+        description: "Region id from regions.json, or 'all'"
+        default: "all"
+  schedule:
+    # Every three months (1 Jan, Apr, Jul, Oct), so maps and tracks stay current.
+    - cron: "17 14 1 1,4,7,10 *"
+
+env:
+  MAX_ZOOM: "15"
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      regions: ${{ steps.pick.outputs.regions }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: pick
+        env:
+          WANT: ${{ inputs.region || 'all' }}
+        run: |
+          python - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, os
+          regions = json.load(open("regions.json"))["regions"]
+          want = os.environ["WANT"].strip()
+          if want != "all":
+              regions = [r for r in regions if r["id"] == want]
+              if not regions:
+                  raise SystemExit(f"No region called {want!r} in regions.json")
+          print("regions=" + json.dumps(regions, ensure_ascii=False))
+          PY
+
+  build:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: write
+    strategy:
+      # One at a time, to keep the load on the Overpass and tracks services light.
+      max-parallel: 1
+      fail-fast: false
+      matrix:
+        region: ${{ fromJson(needs.plan.outputs.regions) }}
+    env:
+      REGION_ID: ${{ matrix.region.id }}
+      REGION_JSON: ${{ toJson(matrix.region) }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install tools
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          pip install -r tools/requirements.txt
+          # pmtiles CLI (BSD licence) cuts an area out of a planet basemap.
+          gh release download --repo protomaps/go-pmtiles --pattern "*Linux_x86_64.tar.gz" --dir /tmp/pmtiles
+          tar -xzf /tmp/pmtiles/*.tar.gz -C /tmp/pmtiles
+          sudo mv /tmp/pmtiles/pmtiles /usr/local/bin/pmtiles
+
+      - name: Work out the area
+        run: |
+          BBOX=$(python -c "import json,os; print(','.join(str(v) for v in json.loads(os.environ['REGION_JSON'])['bbox']))")
+          echo "BBOX=$BBOX" >> "$GITHUB_ENV"
+          echo "TAG=$REGION_ID-$(date -u +%Y%m%d)-${{ github.run_number }}" >> "$GITHUB_ENV"
+          echo "Region $REGION_ID, bbox $BBOX"
+
+      - name: Cut the base map
+        run: |
+          mkdir -p pack
+          # Protomaps publishes daily OpenStreetMap basemap builds; use the newest one available.
+          for days_ago in $(seq 0 14); do
+            DAY=$(date -u -d "-$days_ago day" +%Y%m%d)
+            URL="https://build.protomaps.com/$DAY.pmtiles"
+            if curl -sfI "$URL" > /dev/null; then echo "Using $URL"; break; fi
+            URL=""
+          done
+          if [ -z "$URL" ]; then echo "No recent Protomaps build found"; exit 1; fi
+          echo "BASEMAP_BUILD=$DAY" >> "$GITHUB_ENV"
+          pmtiles extract "$URL" pack/basemap.pmtiles --bbox="$BBOX" --maxzoom="$MAX_ZOOM"
+          pmtiles show pack/basemap.pmtiles | head -20
+
+      - name: Fetch tracks (Herenga ā Nuku)
+        run: python tools/fetch_tracks.py --bbox "$BBOX" --out pack/tracks.geojson
+
+      - name: Fetch named areas (OpenStreetMap)
+        run: python tools/fetch_areas.py --bbox "$BBOX" --out pack/areas.geojson
+
+      - name: Write map info
+        run: |
+          python tools/write_info.py --dir pack --region "$REGION_JSON" --max-zoom "$MAX_ZOOM" \
+            --basemap-build "$BASEMAP_BUILD" --tag "$TAG"
+          cat pack/report.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$TAG" pack/basemap.pmtiles pack/tracks.geojson pack/areas.geojson pack/map_info.json \
+            --title "$(python -c "import json,os; print(json.loads(os.environ['REGION_JSON'])['name'])") map pack ($(date -u +%-d\ %b\ %Y))" \
+            --notes-file pack/report.md
+
+  catalogue:
+    needs: build
+    if: always()
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Refresh packs.json
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python tools/update_catalogue.py
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add packs.json
+          git diff --cached --quiet || { git commit -m "Update packs.json"; git push; }

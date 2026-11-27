@@ -1,0 +1,17 @@
+{
+  "_note": "Regions the pack builder knows. bbox is west,south,east,north. Add a region here, then run the Build map packs workflow.",
+  "regions": [
+    {
+      "id": "auckland",
+      "name": "Auckland",
+      "description": "The whole Auckland region, from Te Hana to the Hunua Ranges, with Waiheke, Great Barrier, Little Barrier and the other Gulf islands.",
+      "bbox": [174.15, -37.30, 175.60, -35.88]
+    },
+    {
+      "id": "coromandel",
+      "name": "Coromandel",
+      "description": "The Coromandel Peninsula from Cape Colville to Waihi, with the Mercury Islands and other offshore islands.",
+      "bbox": [175.25, -37.45, 176.00, -36.30]
+    }
+  ]
+}
