@@ -98,6 +98,9 @@ jobs:
       - name: Fetch named areas (OpenStreetMap)
         run: python tools/fetch_areas.py --bbox "$BBOX" --out pack/areas.geojson
 
+      - name: Fetch walkable paths (OpenStreetMap)
+        run: python tools/fetch_paths.py --bbox "$BBOX" --out pack/paths.geojson
+
       - name: Write map info
         run: |
           python tools/write_info.py --dir pack --region "$REGION_JSON" --max-zoom "$MAX_ZOOM" \
@@ -108,7 +111,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create "$TAG" pack/basemap.pmtiles pack/tracks.geojson pack/areas.geojson pack/map_info.json \
+          gh release create "$TAG" pack/basemap.pmtiles pack/tracks.geojson pack/areas.geojson pack/paths.geojson pack/map_info.json \
             --title "$(python -c "import json,os; print(json.loads(os.environ['REGION_JSON'])['name'])") map pack ($(date -u +%-d\ %b\ %Y))" \
             --notes-file pack/report.md
 

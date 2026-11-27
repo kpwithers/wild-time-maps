@@ -8,6 +8,7 @@ from pathlib import Path
 
 REPO = "kpwithers/wild-time-maps"
 FILES = ["basemap.pmtiles", "tracks.geojson", "areas.geojson", "map_info.json"]
+OPTIONAL = ["paths.geojson"]  # Packs built before 28 Nov 2026 have no paths.
 
 
 def all_releases():
@@ -29,7 +30,8 @@ def main():
         if not all(f in assets for f in FILES):
             print(f"{newest['tag_name']} is missing files, skipping")
             continue
-        files = [{"name": f, "url": assets[f]["browser_download_url"], "bytes": assets[f]["size"]} for f in FILES]
+        names = FILES + [f for f in OPTIONAL if f in assets]
+        files = [{"name": f, "url": assets[f]["browser_download_url"], "bytes": assets[f]["size"]} for f in names]
         packs.append({
             "id": region["id"],
             "name": region["name"],

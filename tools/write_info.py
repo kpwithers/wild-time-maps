@@ -23,6 +23,8 @@ def main():
     region = json.loads(a.region)
     tracks = len(json.loads((d / "tracks.geojson").read_text())["features"])
     areas = json.loads((d / "areas.geojson").read_text())["features"]
+    paths_file = d / "paths.geojson"
+    paths = len(json.loads(paths_file.read_text())["features"]) if paths_file.exists() else 0
     files = {f.name: f.stat().st_size for f in sorted(d.iterdir()) if f.suffix in (".pmtiles", ".geojson")}
     info = {
         "id": region["id"],
@@ -35,6 +37,7 @@ def main():
         "files": files,
         "track_features": tracks,
         "named_areas": len(areas),
+        "path_sections": paths,
         "attribution": ATTRIBUTION,
     }
     (d / "map_info.json").write_text(json.dumps(info, ensure_ascii=False, indent=1))
@@ -43,7 +46,7 @@ def main():
              "| File | Size |", "|---|---|"]
     lines += [f"| {k} | {v / 1e6:.2f} MB |" for k, v in files.items()]
     lines += [f"| **Total** | **{sum(files.values()) / 1e6:.2f} MB** |", "",
-              f"Track features: {tracks}. Named areas: {len(areas)}.", "", "## Credits", ""]
+              f"Track features: {tracks}. Named areas: {len(areas)}. Path sections: {paths}.", "", "## Credits", ""]
     lines += [f"- {x}" for x in ATTRIBUTION]
     (d / "report.md").write_text("\n".join(lines) + "\n")
     print("\n".join(lines))

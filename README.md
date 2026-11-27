@@ -4,13 +4,14 @@ Offline map and track packs for **Wild Time**, a non-commercial app of nature ch
 
 ## What's in a pack
 
-Each region is published as a [release](../../releases) named `<region>-<date>-<run>`, with four files:
+Each region is published as a [release](../../releases) named `<region>-<date>-<run>`, with five files:
 
 | File | What it is |
 |---|---|
 | `basemap.pmtiles` | Vector map tiles (zoom 0–15), cut from the Protomaps OpenStreetMap build |
 | `tracks.geojson` | Walking tracks from the Herenga ā Nuku National Tracks and Trails dataset |
 | `areas.geojson` | Named parks, reserves and beaches from OpenStreetMap, used to turn a GPS position into a place name on the phone |
+| `paths.geojson` | Walkable paths from OpenStreetMap (park paths, council walkways, bush tracks, steps), split at junctions, for families to build their own trails |
 | `map_info.json` | Region, area, build dates, file sizes and credits |
 
 [`packs.json`](packs.json) lists the newest pack for every region, with download links and sizes. The app reads it from `https://raw.githubusercontent.com/kpwithers/wild-time-maps/main/packs.json`.
