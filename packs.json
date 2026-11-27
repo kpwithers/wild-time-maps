@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-27T07:02:30Z",
+ "updated": "2026-11-27T18:19:22Z",
  "packs": [
   {
    "id": "auckland",
@@ -48,29 +48,34 @@
     176.0,
     -36.3
    ],
-   "tag": "coromandel-20261127-1",
-   "built": "2026-11-27T02:52:04Z",
-   "total_bytes": 15553962,
+   "tag": "coromandel-20261127-2",
+   "built": "2026-11-27T18:15:26Z",
+   "total_bytes": 17383405,
    "files": [
     {
      "name": "basemap.pmtiles",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/coromandel-20261127-1/basemap.pmtiles",
-     "bytes": 13162164
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/coromandel-20261127-2/basemap.pmtiles",
+     "bytes": 13162161
     },
     {
      "name": "tracks.geojson",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/coromandel-20261127-1/tracks.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/coromandel-20261127-2/tracks.geojson",
      "bytes": 1762005
     },
     {
      "name": "areas.geojson",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/coromandel-20261127-1/areas.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/coromandel-20261127-2/areas.geojson",
      "bytes": 629053
     },
     {
      "name": "map_info.json",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/coromandel-20261127-1/map_info.json",
-     "bytes": 740
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/coromandel-20261127-2/map_info.json",
+     "bytes": 792
+    },
+    {
+     "name": "paths.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/coromandel-20261127-2/paths.geojson",
+     "bytes": 1829394
     }
    ]
   }
