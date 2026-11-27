@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-27T18:19:22Z",
+ "updated": "2026-11-27T18:23:30Z",
  "packs": [
   {
    "id": "auckland",
@@ -12,29 +12,34 @@
     175.6,
     -35.88
    ],
-   "tag": "auckland-20261127-1",
-   "built": "2026-11-27T02:52:04Z",
-   "total_bytes": 90688761,
+   "tag": "auckland-20261127-3",
+   "built": "2026-11-27T18:19:22Z",
+   "total_bytes": 101639010,
    "files": [
     {
      "name": "basemap.pmtiles",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/auckland-20261127-1/basemap.pmtiles",
-     "bytes": 81874268
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/auckland-20261127-3/basemap.pmtiles",
+     "bytes": 81876811
     },
     {
      "name": "tracks.geojson",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/auckland-20261127-1/tracks.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/auckland-20261127-3/tracks.geojson",
      "bytes": 6041982
     },
     {
      "name": "areas.geojson",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/auckland-20261127-1/areas.geojson",
-     "bytes": 2771746
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/auckland-20261127-3/areas.geojson",
+     "bytes": 2771774
     },
     {
      "name": "map_info.json",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/auckland-20261127-1/map_info.json",
-     "bytes": 765
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/auckland-20261127-3/map_info.json",
+     "bytes": 819
+    },
+    {
+     "name": "paths.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/auckland-20261127-3/paths.geojson",
+     "bytes": 10947624
     }
    ]
   },
