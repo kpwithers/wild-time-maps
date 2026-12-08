@@ -18,6 +18,9 @@ from shapely.geometry import LineString
 
 from overpass import elements
 
+# Path kinds people walk on. Footpaths beside roads (sidewalks, crossings) are left out.
+KINDS = "path|footway|track|steps|bridleway|pedestrian"
+SKIP_FOOTWAY = "sidewalk|crossing|traffic_island|access_aisle"
 
 
 def from_pbf(path):
