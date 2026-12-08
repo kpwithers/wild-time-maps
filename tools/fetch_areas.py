@@ -11,23 +11,10 @@ import urllib.request
 from pathlib import Path
 
 import osm2geojson
+
+from overpass import elements
 from shapely.geometry import mapping, shape
 
-OVERPASS = "https://overpass-api.de/api/interpreter"
-USER_AGENT = "WildTimeMaps/1.0 (non-commercial family nature app; https://github.com/kpwithers/wild-time-maps)"
-
-
-def overpass(query):
-    body = urllib.parse.urlencode({"data": query}).encode()
-    request = urllib.request.Request(OVERPASS, data=body, headers={"User-Agent": USER_AGENT})
-    for attempt in range(4):
-        try:
-            with urllib.request.urlopen(request, timeout=300) as response:
-                return json.load(response)
-        except Exception as error:  # noqa: BLE001
-            print(f"  retry {attempt + 1}: {error}", file=sys.stderr)
-            time.sleep(15 * (attempt + 1))
-    raise RuntimeError("Overpass request failed")
 
 
 def kind_of(tags):
@@ -44,21 +31,18 @@ def main():
     parser.add_argument("--out", default="areas.geojson")
     args = parser.parse_args()
     west, south, east, north = (float(v) for v in args.bbox.split(","))
-    box = f"{south},{west},{north},{east}"
-
-    query = f"""
-    [out:json][timeout:240];
-    (
-      way["leisure"~"^(park|nature_reserve)$"]["name"]({box});
-      relation["leisure"~"^(park|nature_reserve)$"]["name"]({box});
-      way["boundary"="protected_area"]["name"]({box});
-      relation["boundary"="protected_area"]["name"]({box});
-      way["natural"="beach"]["name"]({box});
-      relation["natural"="beach"]["name"]({box});
-    );
-    out geom;
-    """
-    data = overpass(query)
+    template = (
+        "[out:json][timeout:300];("
+        'way["leisure"~"^(park|nature_reserve)$"]["name"]({box});'
+        'relation["leisure"~"^(park|nature_reserve)$"]["name"]({box});'
+        'way["boundary"="protected_area"]["name"]({box});'
+        'relation["boundary"="protected_area"]["name"]({box});'
+        'way["natural"="beach"]["name"]({box});'
+        'relation["natural"="beach"]["name"]({box});'
+        ");out geom;"
+    )
+    # One-degree tiles; a park crossing a tile edge comes back from both and is kept once.
+    data = elements(template, west, south, east, north, size=1.0)
     collection = osm2geojson.json2geojson(data)
 
     areas = {}

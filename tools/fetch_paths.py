@@ -16,25 +16,8 @@ from pathlib import Path
 
 from shapely.geometry import LineString
 
-OVERPASS = "https://overpass-api.de/api/interpreter"
-USER_AGENT = "WildTimeMaps/1.0 (non-commercial family nature app; https://github.com/kpwithers/wild-time-maps)"
+from overpass import elements
 
-# Path kinds people walk on. Footpaths beside roads (sidewalks, crossings) are left out.
-KINDS = "path|footway|track|steps|bridleway|pedestrian"
-SKIP_FOOTWAY = "sidewalk|crossing|traffic_island|access_aisle"
-
-
-def overpass(query):
-    body = urllib.parse.urlencode({"data": query}).encode()
-    request = urllib.request.Request(OVERPASS, data=body, headers={"User-Agent": USER_AGENT})
-    for attempt in range(4):
-        try:
-            with urllib.request.urlopen(request, timeout=600) as response:
-                return json.load(response)
-        except Exception as error:  # noqa: BLE001
-            print(f"  retry {attempt + 1}: {error}", file=sys.stderr)
-            time.sleep(20 * (attempt + 1))
-    raise RuntimeError("Overpass request failed")
 
 
 def main():
@@ -44,14 +27,13 @@ def main():
     parser.add_argument("--simplify-m", type=float, default=1.5, help="simplify tolerance in metres")
     args = parser.parse_args()
     west, south, east, north = (float(v) for v in args.bbox.split(","))
-    box = f"{south},{west},{north},{east}"
-
-    query = f"""
-    [out:json][timeout:500][maxsize:1073741824];
-    way["highway"~"^({KINDS})$"]["area"!="yes"]["access"!~"^(private|no)$"]["footway"!~"^({SKIP_FOOTWAY})$"]({box});
-    out body geom;
-    """
-    data = overpass(query)
+    # Half-degree tiles keep each request light; ways crossing a tile edge are merged by id.
+    template = (
+        "[out:json][timeout:300][maxsize:536870912];"
+        f'way["highway"~"^({KINDS})$"]["area"!="yes"]["access"!~"^(private|no)$"]["footway"!~"^({SKIP_FOOTWAY})$"]'
+        "({box});out body geom;"
+    )
+    data = elements(template, west, south, east, north, size=0.5)
     ways = [e for e in data.get("elements", []) if e.get("type") == "way" and e.get("geometry")]
     print(f"{len(ways)} ways from OpenStreetMap")
 
