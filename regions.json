@@ -5,13 +5,188 @@
       "id": "auckland",
       "name": "Auckland",
       "description": "The whole Auckland region, from Te Hana to the Hunua Ranges, with Waiheke, Great Barrier, Little Barrier and the other Gulf islands.",
-      "bbox": [174.15, -37.30, 175.60, -35.88]
+      "bbox": [
+        174.15,
+        -37.3,
+        175.6,
+        -35.88
+      ]
     },
     {
       "id": "coromandel",
       "name": "Coromandel",
       "description": "The Coromandel Peninsula from Cape Colville to Waihi, with the Mercury Islands and other offshore islands.",
-      "bbox": [175.25, -37.45, 176.00, -36.30]
+      "bbox": [
+        175.25,
+        -37.45,
+        176.0,
+        -36.3
+      ]
+    },
+    {
+      "id": "northland",
+      "name": "Northland",
+      "description": "Te Tai Tokerau from Cape Reinga to Mangawhai, with the Bay of Islands, Whangārei, the Hokianga and Kaipara.",
+      "bbox": [
+        172.6,
+        -36.4,
+        174.75,
+        -34.38
+      ]
+    },
+    {
+      "id": "waikato",
+      "name": "Waikato",
+      "description": "Hamilton, Raglan, Waitomo, Cambridge and the Hauraki Plains, down to Te Kūiti and Tokoroa.",
+      "bbox": [
+        174.55,
+        -38.6,
+        175.9,
+        -37.05
+      ]
+    },
+    {
+      "id": "bay-of-plenty",
+      "name": "Bay of Plenty and Rotorua",
+      "description": "Waihī Beach to Ōpōtiki, with Tauranga, Mount Maunganui, Rotorua and the lakes, and Whakatāne.",
+      "bbox": [
+        175.85,
+        -38.65,
+        177.4,
+        -37.35
+      ]
+    },
+    {
+      "id": "gisborne",
+      "name": "Gisborne and East Cape",
+      "description": "Tairāwhiti: Gisborne, Tolaga Bay, Tokomaru Bay and the East Cape around to Te Araroa.",
+      "bbox": [
+        177.0,
+        -39.05,
+        178.65,
+        -37.45
+      ]
+    },
+    {
+      "id": "central-plateau",
+      "name": "Taupō and Tongariro",
+      "description": "Lake Taupō, Tongariro National Park, Ruapehu, Tūrangi and the Kaimanawa Ranges.",
+      "bbox": [
+        175.3,
+        -39.6,
+        176.35,
+        -38.55
+      ]
+    },
+    {
+      "id": "taranaki",
+      "name": "Taranaki",
+      "description": "New Plymouth, Taranaki Maunga (Egmont National Park), Hāwera and the surf highway.",
+      "bbox": [
+        173.7,
+        -39.95,
+        174.95,
+        -38.7
+      ]
+    },
+    {
+      "id": "hawkes-bay",
+      "name": "Hawke's Bay",
+      "description": "Napier, Hastings, Wairoa, Te Mata Peak and the Ruahine foothills.",
+      "bbox": [
+        176.2,
+        -40.45,
+        178.05,
+        -38.9
+      ]
+    },
+    {
+      "id": "manawatu-whanganui",
+      "name": "Manawatū and Whanganui",
+      "description": "Palmerston North, Whanganui and the Whanganui River, Feilding, Levin and the Manawatū Gorge.",
+      "bbox": [
+        174.85,
+        -40.7,
+        176.25,
+        -39.55
+      ]
+    },
+    {
+      "id": "wellington",
+      "name": "Wellington and Wairarapa",
+      "description": "Wellington, the Hutt Valley, Kāpiti Coast and the Wairarapa down to Cape Palliser.",
+      "bbox": [
+        174.75,
+        -41.65,
+        176.4,
+        -40.6
+      ]
+    },
+    {
+      "id": "nelson-tasman",
+      "name": "Nelson and Tasman",
+      "description": "Nelson, Motueka, Golden Bay, Abel Tasman and Kahurangi National Parks, and the Nelson Lakes.",
+      "bbox": [
+        172.0,
+        -42.2,
+        173.65,
+        -40.45
+      ]
+    },
+    {
+      "id": "marlborough",
+      "name": "Marlborough",
+      "description": "Blenheim, Picton, the Marlborough Sounds, the Queen Charlotte Track and Kaikōura.",
+      "bbox": [
+        173.4,
+        -42.5,
+        174.5,
+        -40.75
+      ]
+    },
+    {
+      "id": "west-coast",
+      "name": "West Coast",
+      "description": "Te Tai o Poutini from Karamea to Haast, with Punakaiki, Hokitika and the Franz Josef and Fox glaciers.",
+      "bbox": [
+        168.0,
+        -44.15,
+        172.45,
+        -41.1
+      ]
+    },
+    {
+      "id": "canterbury",
+      "name": "Canterbury",
+      "description": "Christchurch, Banks Peninsula, Hanmer Springs, Arthur's Pass, the Mackenzie Basin and Aoraki/Mount Cook, down to Timaru and Ōamaru.",
+      "bbox": [
+        170.3,
+        -45.15,
+        173.95,
+        -42.3
+      ]
+    },
+    {
+      "id": "otago",
+      "name": "Otago",
+      "description": "Dunedin and the Otago Peninsula, Queenstown, Wānaka, Central Otago and the Catlins coast.",
+      "bbox": [
+        168.3,
+        -46.45,
+        171.1,
+        -44.3
+      ]
+    },
+    {
+      "id": "southland",
+      "name": "Southland and Fiordland",
+      "description": "Invercargill, Te Anau, Milford Sound, Fiordland and Rakiura Stewart Island.",
+      "bbox": [
+        166.4,
+        -47.35,
+        169.2,
+        -44.6
+      ]
     }
   ]
 }
