@@ -38,8 +38,25 @@ jobs:
           print("regions=" + json.dumps(regions, ensure_ascii=False))
           PY
 
+  # One download of the New Zealand OpenStreetMap extract (Geofabrik, ODbL), shared by every
+  # region, instead of many heavy Overpass requests to busy public servers.
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download the New Zealand extract
+        run: |
+          curl -fsSL -A "WildTimeMaps/1.0 (non-commercial; https://github.com/kpwithers/wild-time-maps)" \
+            -o new-zealand.osm.pbf https://download.geofabrik.de/australia-oceania/new-zealand-latest.osm.pbf
+          ls -la new-zealand.osm.pbf
+      - uses: actions/upload-artifact@v4
+        with:
+          name: nz-extract
+          path: new-zealand.osm.pbf
+          retention-days: 1
+          compression-level: 0
+
   build:
-    needs: plan
+    needs: [plan, extract]
     runs-on: ubuntu-latest
     timeout-minutes: 120
     permissions:
@@ -95,11 +112,22 @@ jobs:
       - name: Fetch tracks (Herenga ā Nuku)
         run: python tools/fetch_tracks.py --bbox "$BBOX" --out pack/tracks.geojson
 
-      - name: Fetch named areas (OpenStreetMap)
-        run: python tools/fetch_areas.py --bbox "$BBOX" --out pack/areas.geojson
+      - uses: actions/download-artifact@v4
+        with:
+          name: nz-extract
 
-      - name: Fetch walkable paths (OpenStreetMap)
-        run: python tools/fetch_paths.py --bbox "$BBOX" --out pack/paths.geojson
+      - name: Cut the region out of the extract
+        run: |
+          # osmium-tool (GPL-3) is only run here in CI; nothing of it ships in the packs.
+          sudo apt-get install -y -qq osmium-tool
+          osmium extract -b "$BBOX" -s smart --overwrite new-zealand.osm.pbf -o region.osm.pbf
+          ls -la region.osm.pbf
+
+      - name: Named areas (OpenStreetMap)
+        run: python tools/fetch_areas.py --bbox "$BBOX" --pbf region.osm.pbf --out pack/areas.geojson
+
+      - name: Walkable paths (OpenStreetMap)
+        run: python tools/fetch_paths.py --bbox "$BBOX" --pbf region.osm.pbf --out pack/paths.geojson
 
       - name: Write map info
         run: |

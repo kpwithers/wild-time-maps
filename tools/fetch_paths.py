@@ -20,10 +20,35 @@ from overpass import elements
 
 
 
+def from_pbf(path):
+    """The same ways as the Overpass query, read from a regional extract (no load on public servers)."""
+    import osmium  # pyosmium, BSD-2 licence
+
+    kinds, skip = set(KINDS.split("|")), set(SKIP_FOOTWAY.split("|"))
+    out = []
+
+    class Ways(osmium.SimpleHandler):
+        def way(self, w):
+            t = {tag.k: tag.v for tag in w.tags}
+            if t.get("highway") not in kinds or t.get("area") == "yes":
+                return
+            if t.get("access") in ("private", "no") or t.get("footway") in skip:
+                return
+            nodes = [n for n in w.nodes if n.location.valid()]
+            if len(nodes) < 2:
+                return
+            out.append({"type": "way", "id": w.id, "tags": t, "nodes": [n.ref for n in nodes],
+                        "geometry": [{"lon": n.lon, "lat": n.lat} for n in nodes]})
+
+    Ways().apply_file(path, locations=True)
+    return {"elements": out}
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--bbox", required=True, help="west,south,east,north")
     parser.add_argument("--out", default="paths.geojson")
+    parser.add_argument("--pbf", help="read from this OpenStreetMap extract instead of Overpass")
     parser.add_argument("--simplify-m", type=float, default=1.5, help="simplify tolerance in metres")
     args = parser.parse_args()
     west, south, east, north = (float(v) for v in args.bbox.split(","))
@@ -33,7 +58,7 @@ def main():
         f'way["highway"~"^({KINDS})$"]["area"!="yes"]["access"!~"^(private|no)$"]["footway"!~"^({SKIP_FOOTWAY})$"]'
         "({box});out body geom;"
     )
-    data = elements(template, west, south, east, north, size=0.5)
+    data = from_pbf(args.pbf) if args.pbf else elements(template, west, south, east, north, size=0.5)
     ways = [e for e in data.get("elements", []) if e.get("type") == "way" and e.get("geometry")]
     print(f"{len(ways)} ways from OpenStreetMap")
 

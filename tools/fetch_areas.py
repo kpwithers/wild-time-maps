@@ -25,10 +25,37 @@ def kind_of(tags):
     return "park"
 
 
+def from_pbf(path):
+    """Named parks, reserves and beaches as GeoJSON features, read from a regional extract."""
+    import osmium  # pyosmium, BSD-2 licence
+    from shapely import wkb
+
+    features = []
+    factory = osmium.geom.WKBFactory()
+
+    class Areas(osmium.SimpleHandler):
+        def area(self, a):
+            t = {tag.k: tag.v for tag in a.tags}
+            if not t.get("name"):
+                return
+            if not (t.get("leisure") in ("park", "nature_reserve") or t.get("boundary") == "protected_area"
+                    or t.get("natural") == "beach"):
+                return
+            try:
+                geom = wkb.loads(factory.create_multipolygon(a), hex=True)
+            except Exception:  # noqa: BLE001 - broken outlines in OSM are skipped
+                return
+            features.append({"geometry": mapping(geom), "properties": {"tags": t}})
+
+    Areas().apply_file(path, locations=True)
+    return {"features": features}
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--bbox", required=True, help="west,south,east,north")
     parser.add_argument("--out", default="areas.geojson")
+    parser.add_argument("--pbf", help="read from this OpenStreetMap extract instead of Overpass")
     args = parser.parse_args()
     west, south, east, north = (float(v) for v in args.bbox.split(","))
     template = (
@@ -42,8 +69,11 @@ def main():
         ");out geom;"
     )
     # One-degree tiles; a park crossing a tile edge comes back from both and is kept once.
-    data = elements(template, west, south, east, north, size=1.0)
-    collection = osm2geojson.json2geojson(data)
+    if args.pbf:
+        collection = from_pbf(args.pbf)
+    else:
+        data = elements(template, west, south, east, north, size=1.0)
+        collection = osm2geojson.json2geojson(data)
 
     areas = {}
     for feature in collection.get("features", []):
