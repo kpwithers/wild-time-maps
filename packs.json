@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-08T23:46:17Z",
+ "updated": "2026-12-09T00:17:24Z",
  "packs": [
   {
    "id": "auckland",
@@ -12,34 +12,34 @@
     175.6,
     -35.88
    ],
-   "tag": "auckland-20261127-3",
-   "built": "2026-11-27T18:19:22Z",
-   "total_bytes": 101639010,
+   "tag": "auckland-20261208-9",
+   "built": "2026-12-08T23:46:17Z",
+   "total_bytes": 101550737,
    "files": [
     {
      "name": "basemap.pmtiles",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/auckland-20261127-3/basemap.pmtiles",
-     "bytes": 81876811
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/auckland-20261208-9/basemap.pmtiles",
+     "bytes": 81938042
     },
     {
      "name": "tracks.geojson",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/auckland-20261127-3/tracks.geojson",
-     "bytes": 6041982
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/auckland-20261208-9/tracks.geojson",
+     "bytes": 6034624
     },
     {
      "name": "areas.geojson",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/auckland-20261127-3/areas.geojson",
-     "bytes": 2771774
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/auckland-20261208-9/areas.geojson",
+     "bytes": 2619643
     },
     {
      "name": "map_info.json",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/auckland-20261127-3/map_info.json",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/auckland-20261208-9/map_info.json",
      "bytes": 819
     },
     {
      "name": "paths.geojson",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/auckland-20261127-3/paths.geojson",
-     "bytes": 10947624
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/auckland-20261208-9/paths.geojson",
+     "bytes": 10957609
     }
    ]
   },
@@ -53,34 +53,649 @@
     176.0,
     -36.3
    ],
-   "tag": "coromandel-20261208-8",
-   "built": "2026-12-08T23:43:40Z",
-   "total_bytes": 17278315,
+   "tag": "coromandel-20261208-9",
+   "built": "2026-12-08T23:46:17Z",
+   "total_bytes": 17279387,
    "files": [
     {
      "name": "basemap.pmtiles",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/coromandel-20261208-8/basemap.pmtiles",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/coromandel-20261208-9/basemap.pmtiles",
      "bytes": 13163104
     },
     {
      "name": "tracks.geojson",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/coromandel-20261208-8/tracks.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/coromandel-20261208-9/tracks.geojson",
      "bytes": 1754895
     },
     {
      "name": "areas.geojson",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/coromandel-20261208-8/areas.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/coromandel-20261208-9/areas.geojson",
      "bytes": 530130
     },
     {
      "name": "map_info.json",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/coromandel-20261208-8/map_info.json",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/coromandel-20261208-9/map_info.json",
      "bytes": 792
     },
     {
      "name": "paths.geojson",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/coromandel-20261208-8/paths.geojson",
-     "bytes": 1829394
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/coromandel-20261208-9/paths.geojson",
+     "bytes": 1830466
+    }
+   ]
+  },
+  {
+   "id": "northland",
+   "name": "Northland",
+   "description": "Te Tai Tokerau from Cape Reinga to Mangawhai, with the Bay of Islands, Whangārei, the Hokianga and Kaipara.",
+   "bbox": [
+    172.6,
+    -36.4,
+    174.75,
+    -34.38
+   ],
+   "tag": "northland-20261208-9",
+   "built": "2026-12-08T23:46:17Z",
+   "total_bytes": 49564330,
+   "files": [
+    {
+     "name": "basemap.pmtiles",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/northland-20261208-9/basemap.pmtiles",
+     "bytes": 42502370
+    },
+    {
+     "name": "tracks.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/northland-20261208-9/tracks.geojson",
+     "bytes": 2577196
+    },
+    {
+     "name": "areas.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/northland-20261208-9/areas.geojson",
+     "bytes": 1211722
+    },
+    {
+     "name": "map_info.json",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/northland-20261208-9/map_info.json",
+     "bytes": 794
+    },
+    {
+     "name": "paths.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/northland-20261208-9/paths.geojson",
+     "bytes": 3272248
+    }
+   ]
+  },
+  {
+   "id": "waikato",
+   "name": "Waikato",
+   "description": "Hamilton, Raglan, Waitomo, Cambridge and the Hauraki Plains, down to Te Kūiti and Tokoroa.",
+   "bbox": [
+    174.55,
+    -38.6,
+    175.9,
+    -37.05
+   ],
+   "tag": "waikato-20261208-9",
+   "built": "2026-12-08T23:46:17Z",
+   "total_bytes": 63311105,
+   "files": [
+    {
+     "name": "basemap.pmtiles",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/waikato-20261208-9/basemap.pmtiles",
+     "bytes": 52954620
+    },
+    {
+     "name": "tracks.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/waikato-20261208-9/tracks.geojson",
+     "bytes": 3454897
+    },
+    {
+     "name": "areas.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/waikato-20261208-9/areas.geojson",
+     "bytes": 989673
+    },
+    {
+     "name": "map_info.json",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/waikato-20261208-9/map_info.json",
+     "bytes": 771
+    },
+    {
+     "name": "paths.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/waikato-20261208-9/paths.geojson",
+     "bytes": 5911144
+    }
+   ]
+  },
+  {
+   "id": "bay-of-plenty",
+   "name": "Bay of Plenty and Rotorua",
+   "description": "Waihī Beach to Ōpōtiki, with Tauranga, Mount Maunganui, Rotorua and the lakes, and Whakatāne.",
+   "bbox": [
+    175.85,
+    -38.65,
+    177.4,
+    -37.35
+   ],
+   "tag": "bay-of-plenty-20261208-9",
+   "built": "2026-12-08T23:46:17Z",
+   "total_bytes": 54652545,
+   "files": [
+    {
+     "name": "basemap.pmtiles",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/bay-of-plenty-20261208-9/basemap.pmtiles",
+     "bytes": 37750589
+    },
+    {
+     "name": "tracks.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/bay-of-plenty-20261208-9/tracks.geojson",
+     "bytes": 8038397
+    },
+    {
+     "name": "areas.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/bay-of-plenty-20261208-9/areas.geojson",
+     "bytes": 742428
+    },
+    {
+     "name": "map_info.json",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/bay-of-plenty-20261208-9/map_info.json",
+     "bytes": 809
+    },
+    {
+     "name": "paths.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/bay-of-plenty-20261208-9/paths.geojson",
+     "bytes": 8120322
+    }
+   ]
+  },
+  {
+   "id": "gisborne",
+   "name": "Gisborne and East Cape",
+   "description": "Tairāwhiti: Gisborne, Tolaga Bay, Tokomaru Bay and the East Cape around to Te Araroa.",
+   "bbox": [
+    177.0,
+    -39.05,
+    178.65,
+    -37.45
+   ],
+   "tag": "gisborne-20261208-9",
+   "built": "2026-12-08T23:46:17Z",
+   "total_bytes": 33992105,
+   "files": [
+    {
+     "name": "basemap.pmtiles",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/gisborne-20261208-9/basemap.pmtiles",
+     "bytes": 29662258
+    },
+    {
+     "name": "tracks.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/gisborne-20261208-9/tracks.geojson",
+     "bytes": 1375666
+    },
+    {
+     "name": "areas.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/gisborne-20261208-9/areas.geojson",
+     "bytes": 469070
+    },
+    {
+     "name": "map_info.json",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/gisborne-20261208-9/map_info.json",
+     "bytes": 781
+    },
+    {
+     "name": "paths.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/gisborne-20261208-9/paths.geojson",
+     "bytes": 2484330
+    }
+   ]
+  },
+  {
+   "id": "central-plateau",
+   "name": "Taupō and Tongariro",
+   "description": "Lake Taupō, Tongariro National Park, Ruapehu, Tūrangi and the Kaimanawa Ranges.",
+   "bbox": [
+    175.3,
+    -39.6,
+    176.35,
+    -38.55
+   ],
+   "tag": "central-plateau-20261209-9",
+   "built": "2026-12-08T23:46:17Z",
+   "total_bytes": 26371679,
+   "files": [
+    {
+     "name": "basemap.pmtiles",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/central-plateau-20261209-9/basemap.pmtiles",
+     "bytes": 20933424
+    },
+    {
+     "name": "tracks.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/central-plateau-20261209-9/tracks.geojson",
+     "bytes": 2253793
+    },
+    {
+     "name": "areas.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/central-plateau-20261209-9/areas.geojson",
+     "bytes": 479821
+    },
+    {
+     "name": "map_info.json",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/central-plateau-20261209-9/map_info.json",
+     "bytes": 789
+    },
+    {
+     "name": "paths.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/central-plateau-20261209-9/paths.geojson",
+     "bytes": 2703852
+    }
+   ]
+  },
+  {
+   "id": "taranaki",
+   "name": "Taranaki",
+   "description": "New Plymouth, Taranaki Maunga (Egmont National Park), Hāwera and the surf highway.",
+   "bbox": [
+    173.7,
+    -39.95,
+    174.95,
+    -38.7
+   ],
+   "tag": "taranaki-20261209-9",
+   "built": "2026-12-08T23:46:17Z",
+   "total_bytes": 25981619,
+   "files": [
+    {
+     "name": "basemap.pmtiles",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/taranaki-20261209-9/basemap.pmtiles",
+     "bytes": 22522473
+    },
+    {
+     "name": "tracks.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/taranaki-20261209-9/tracks.geojson",
+     "bytes": 1804197
+    },
+    {
+     "name": "areas.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/taranaki-20261209-9/areas.geojson",
+     "bytes": 453238
+    },
+    {
+     "name": "map_info.json",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/taranaki-20261209-9/map_info.json",
+     "bytes": 765
+    },
+    {
+     "name": "paths.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/taranaki-20261209-9/paths.geojson",
+     "bytes": 1200946
+    }
+   ]
+  },
+  {
+   "id": "hawkes-bay",
+   "name": "Hawke's Bay",
+   "description": "Napier, Hastings, Wairoa, Te Mata Peak and the Ruahine foothills.",
+   "bbox": [
+    176.2,
+    -40.45,
+    178.05,
+    -38.9
+   ],
+   "tag": "hawkes-bay-20261209-9",
+   "built": "2026-12-08T23:46:17Z",
+   "total_bytes": 35964143,
+   "files": [
+    {
+     "name": "basemap.pmtiles",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/hawkes-bay-20261209-9/basemap.pmtiles",
+     "bytes": 30450890
+    },
+    {
+     "name": "tracks.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/hawkes-bay-20261209-9/tracks.geojson",
+     "bytes": 2229016
+    },
+    {
+     "name": "areas.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/hawkes-bay-20261209-9/areas.geojson",
+     "bytes": 378628
+    },
+    {
+     "name": "map_info.json",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/hawkes-bay-20261209-9/map_info.json",
+     "bytes": 754
+    },
+    {
+     "name": "paths.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/hawkes-bay-20261209-9/paths.geojson",
+     "bytes": 2904855
+    }
+   ]
+  },
+  {
+   "id": "manawatu-whanganui",
+   "name": "Manawatū and Whanganui",
+   "description": "Palmerston North, Whanganui and the Whanganui River, Feilding, Levin and the Manawatū Gorge.",
+   "bbox": [
+    174.85,
+    -40.7,
+    176.25,
+    -39.55
+   ],
+   "tag": "manawatu-whanganui-20261209-9",
+   "built": "2026-12-08T23:46:17Z",
+   "total_bytes": 38404266,
+   "files": [
+    {
+     "name": "basemap.pmtiles",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/manawatu-whanganui-20261209-9/basemap.pmtiles",
+     "bytes": 31617219
+    },
+    {
+     "name": "tracks.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/manawatu-whanganui-20261209-9/tracks.geojson",
+     "bytes": 4209046
+    },
+    {
+     "name": "areas.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/manawatu-whanganui-20261209-9/areas.geojson",
+     "bytes": 406858
+    },
+    {
+     "name": "map_info.json",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/manawatu-whanganui-20261209-9/map_info.json",
+     "bytes": 812
+    },
+    {
+     "name": "paths.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/manawatu-whanganui-20261209-9/paths.geojson",
+     "bytes": 2170331
+    }
+   ]
+  },
+  {
+   "id": "wellington",
+   "name": "Wellington and Wairarapa",
+   "description": "Wellington, the Hutt Valley, Kāpiti Coast and the Wairarapa down to Cape Palliser.",
+   "bbox": [
+    174.75,
+    -41.65,
+    176.4,
+    -40.6
+   ],
+   "tag": "wellington-20261209-9",
+   "built": "2026-12-08T23:46:17Z",
+   "total_bytes": 61616856,
+   "files": [
+    {
+     "name": "basemap.pmtiles",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/wellington-20261209-9/basemap.pmtiles",
+     "bytes": 42072620
+    },
+    {
+     "name": "tracks.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/wellington-20261209-9/tracks.geojson",
+     "bytes": 10500781
+    },
+    {
+     "name": "areas.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/wellington-20261209-9/areas.geojson",
+     "bytes": 569076
+    },
+    {
+     "name": "map_info.json",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/wellington-20261209-9/map_info.json",
+     "bytes": 788
+    },
+    {
+     "name": "paths.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/wellington-20261209-9/paths.geojson",
+     "bytes": 8473591
+    }
+   ]
+  },
+  {
+   "id": "nelson-tasman",
+   "name": "Nelson and Tasman",
+   "description": "Nelson, Motueka, Golden Bay, Abel Tasman and Kahurangi National Parks, and the Nelson Lakes.",
+   "bbox": [
+    172.0,
+    -42.2,
+    173.65,
+    -40.45
+   ],
+   "tag": "nelson-tasman-20261209-9",
+   "built": "2026-12-08T23:46:17Z",
+   "total_bytes": 51626560,
+   "files": [
+    {
+     "name": "basemap.pmtiles",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/nelson-tasman-20261209-9/basemap.pmtiles",
+     "bytes": 35767518
+    },
+    {
+     "name": "tracks.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/nelson-tasman-20261209-9/tracks.geojson",
+     "bytes": 10103008
+    },
+    {
+     "name": "areas.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/nelson-tasman-20261209-9/areas.geojson",
+     "bytes": 762720
+    },
+    {
+     "name": "map_info.json",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/nelson-tasman-20261209-9/map_info.json",
+     "bytes": 793
+    },
+    {
+     "name": "paths.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/nelson-tasman-20261209-9/paths.geojson",
+     "bytes": 4992521
+    }
+   ]
+  },
+  {
+   "id": "marlborough",
+   "name": "Marlborough",
+   "description": "Blenheim, Picton, the Marlborough Sounds, the Queen Charlotte Track and Kaikōura.",
+   "bbox": [
+    173.4,
+    -42.5,
+    174.5,
+    -40.75
+   ],
+   "tag": "marlborough-20261209-9",
+   "built": "2026-12-08T23:46:17Z",
+   "total_bytes": 26717494,
+   "files": [
+    {
+     "name": "basemap.pmtiles",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/marlborough-20261209-9/basemap.pmtiles",
+     "bytes": 20164588
+    },
+    {
+     "name": "tracks.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/marlborough-20261209-9/tracks.geojson",
+     "bytes": 3562918
+    },
+    {
+     "name": "areas.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/marlborough-20261209-9/areas.geojson",
+     "bytes": 770148
+    },
+    {
+     "name": "map_info.json",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/marlborough-20261209-9/map_info.json",
+     "bytes": 773
+    },
+    {
+     "name": "paths.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/marlborough-20261209-9/paths.geojson",
+     "bytes": 2219067
+    }
+   ]
+  },
+  {
+   "id": "west-coast",
+   "name": "West Coast",
+   "description": "Te Tai o Poutini from Karamea to Haast, with Punakaiki, Hokitika and the Franz Josef and Fox glaciers.",
+   "bbox": [
+    168.0,
+    -44.15,
+    172.45,
+    -41.1
+   ],
+   "tag": "west-coast-20261209-9",
+   "built": "2026-12-08T23:46:17Z",
+   "total_bytes": 88498612,
+   "files": [
+    {
+     "name": "basemap.pmtiles",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/west-coast-20261209-9/basemap.pmtiles",
+     "bytes": 74271073
+    },
+    {
+     "name": "tracks.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/west-coast-20261209-9/tracks.geojson",
+     "bytes": 7411044
+    },
+    {
+     "name": "areas.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/west-coast-20261209-9/areas.geojson",
+     "bytes": 1946757
+    },
+    {
+     "name": "map_info.json",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/west-coast-20261209-9/map_info.json",
+     "bytes": 791
+    },
+    {
+     "name": "paths.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/west-coast-20261209-9/paths.geojson",
+     "bytes": 4868947
+    }
+   ]
+  },
+  {
+   "id": "canterbury",
+   "name": "Canterbury",
+   "description": "Christchurch, Banks Peninsula, Hanmer Springs, Arthur's Pass, the Mackenzie Basin and Aoraki/Mount Cook, down to Timaru and Ōamaru.",
+   "bbox": [
+    170.3,
+    -45.15,
+    173.95,
+    -42.3
+   ],
+   "tag": "canterbury-20261209-9",
+   "built": "2026-12-08T23:46:17Z",
+   "total_bytes": 126298078,
+   "files": [
+    {
+     "name": "basemap.pmtiles",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/canterbury-20261209-9/basemap.pmtiles",
+     "bytes": 102245107
+    },
+    {
+     "name": "tracks.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/canterbury-20261209-9/tracks.geojson",
+     "bytes": 11398786
+    },
+    {
+     "name": "areas.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/canterbury-20261209-9/areas.geojson",
+     "bytes": 2495645
+    },
+    {
+     "name": "map_info.json",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/canterbury-20261209-9/map_info.json",
+     "bytes": 827
+    },
+    {
+     "name": "paths.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/canterbury-20261209-9/paths.geojson",
+     "bytes": 10157713
+    }
+   ]
+  },
+  {
+   "id": "otago",
+   "name": "Otago",
+   "description": "Dunedin and the Otago Peninsula, Queenstown, Wānaka, Central Otago and the Catlins coast.",
+   "bbox": [
+    168.3,
+    -46.45,
+    171.1,
+    -44.3
+   ],
+   "tag": "otago-20261209-9",
+   "built": "2026-12-08T23:46:17Z",
+   "total_bytes": 97263461,
+   "files": [
+    {
+     "name": "basemap.pmtiles",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/otago-20261209-9/basemap.pmtiles",
+     "bytes": 72601271
+    },
+    {
+     "name": "tracks.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/otago-20261209-9/tracks.geojson",
+     "bytes": 14140110
+    },
+    {
+     "name": "areas.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/otago-20261209-9/areas.geojson",
+     "bytes": 1806589
+    },
+    {
+     "name": "map_info.json",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/otago-20261209-9/map_info.json",
+     "bytes": 766
+    },
+    {
+     "name": "paths.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/otago-20261209-9/paths.geojson",
+     "bytes": 8714725
+    }
+   ]
+  },
+  {
+   "id": "southland",
+   "name": "Southland and Fiordland",
+   "description": "Invercargill, Te Anau, Milford Sound, Fiordland and Rakiura Stewart Island.",
+   "bbox": [
+    166.4,
+    -47.35,
+    169.2,
+    -44.6
+   ],
+   "tag": "southland-20261209-9",
+   "built": "2026-12-08T23:46:17Z",
+   "total_bytes": 83054351,
+   "files": [
+    {
+     "name": "basemap.pmtiles",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/southland-20261209-9/basemap.pmtiles",
+     "bytes": 66250287
+    },
+    {
+     "name": "tracks.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/southland-20261209-9/tracks.geojson",
+     "bytes": 10067930
+    },
+    {
+     "name": "areas.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/southland-20261209-9/areas.geojson",
+     "bytes": 2099367
+    },
+    {
+     "name": "map_info.json",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/southland-20261209-9/map_info.json",
+     "bytes": 777
+    },
+    {
+     "name": "paths.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/southland-20261209-9/paths.geojson",
+     "bytes": 4635990
     }
    ]
   }
