@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-09T02:45:41Z",
+ "updated": "2026-12-09T03:12:15Z",
  "packs": [
   {
    "id": "auckland",
@@ -12,33 +12,33 @@
     175.6,
     -35.88
    ],
-   "tag": "auckland-20261208-9",
-   "built": "2026-12-08T23:46:17Z",
-   "total_bytes": 101550737,
+   "tag": "auckland-20261209-11",
+   "built": "2026-12-09T02:45:41Z",
+   "total_bytes": 101721138,
    "files": [
     {
      "name": "basemap.pmtiles",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/auckland-20261208-9/basemap.pmtiles",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/auckland-20261209-11/basemap.pmtiles",
      "bytes": 81938042
     },
     {
      "name": "tracks.geojson",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/auckland-20261208-9/tracks.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/auckland-20261209-11/tracks.geojson",
      "bytes": 6034624
     },
     {
      "name": "areas.geojson",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/auckland-20261208-9/areas.geojson",
-     "bytes": 2619643
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/auckland-20261209-11/areas.geojson",
+     "bytes": 2790043
     },
     {
      "name": "map_info.json",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/auckland-20261208-9/map_info.json",
-     "bytes": 819
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/auckland-20261209-11/map_info.json",
+     "bytes": 820
     },
     {
      "name": "paths.geojson",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/auckland-20261208-9/paths.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/auckland-20261209-11/paths.geojson",
      "bytes": 10957609
     }
    ]
@@ -53,33 +53,33 @@
     176.0,
     -36.3
    ],
-   "tag": "coromandel-20261209-10",
-   "built": "2026-12-09T02:41:11Z",
+   "tag": "coromandel-20261209-11",
+   "built": "2026-12-09T02:45:41Z",
    "total_bytes": 17406938,
    "files": [
     {
      "name": "basemap.pmtiles",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/coromandel-20261209-10/basemap.pmtiles",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/coromandel-20261209-11/basemap.pmtiles",
      "bytes": 13163104
     },
     {
      "name": "tracks.geojson",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/coromandel-20261209-10/tracks.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/coromandel-20261209-11/tracks.geojson",
      "bytes": 1754895
     },
     {
      "name": "areas.geojson",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/coromandel-20261209-10/areas.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/coromandel-20261209-11/areas.geojson",
      "bytes": 657680
     },
     {
      "name": "map_info.json",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/coromandel-20261209-10/map_info.json",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/coromandel-20261209-11/map_info.json",
      "bytes": 793
     },
     {
      "name": "paths.geojson",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/coromandel-20261209-10/paths.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/coromandel-20261209-11/paths.geojson",
      "bytes": 1830466
     }
    ]
@@ -94,33 +94,33 @@
     174.75,
     -34.38
    ],
-   "tag": "northland-20261208-9",
-   "built": "2026-12-08T23:46:17Z",
-   "total_bytes": 49564330,
+   "tag": "northland-20261209-11",
+   "built": "2026-12-09T02:45:41Z",
+   "total_bytes": 49639949,
    "files": [
     {
      "name": "basemap.pmtiles",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/northland-20261208-9/basemap.pmtiles",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/northland-20261209-11/basemap.pmtiles",
      "bytes": 42502370
     },
     {
      "name": "tracks.geojson",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/northland-20261208-9/tracks.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/northland-20261209-11/tracks.geojson",
      "bytes": 2577196
     },
     {
      "name": "areas.geojson",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/northland-20261208-9/areas.geojson",
-     "bytes": 1211722
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/northland-20261209-11/areas.geojson",
+     "bytes": 1287340
     },
     {
      "name": "map_info.json",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/northland-20261208-9/map_info.json",
-     "bytes": 794
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/northland-20261209-11/map_info.json",
+     "bytes": 795
     },
     {
      "name": "paths.geojson",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/northland-20261208-9/paths.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/northland-20261209-11/paths.geojson",
      "bytes": 3272248
     }
    ]
@@ -135,33 +135,33 @@
     175.9,
     -37.05
    ],
-   "tag": "waikato-20261208-9",
-   "built": "2026-12-08T23:46:17Z",
-   "total_bytes": 63311105,
+   "tag": "waikato-20261209-11",
+   "built": "2026-12-09T02:45:41Z",
+   "total_bytes": 63595120,
    "files": [
     {
      "name": "basemap.pmtiles",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/waikato-20261208-9/basemap.pmtiles",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/waikato-20261209-11/basemap.pmtiles",
      "bytes": 52954620
     },
     {
      "name": "tracks.geojson",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/waikato-20261208-9/tracks.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/waikato-20261209-11/tracks.geojson",
      "bytes": 3454897
     },
     {
      "name": "areas.geojson",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/waikato-20261208-9/areas.geojson",
-     "bytes": 989673
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/waikato-20261209-11/areas.geojson",
+     "bytes": 1273686
     },
     {
      "name": "map_info.json",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/waikato-20261208-9/map_info.json",
-     "bytes": 771
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/waikato-20261209-11/map_info.json",
+     "bytes": 773
     },
     {
      "name": "paths.geojson",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/waikato-20261208-9/paths.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/waikato-20261209-11/paths.geojson",
      "bytes": 5911144
     }
    ]
@@ -176,33 +176,33 @@
     177.4,
     -37.35
    ],
-   "tag": "bay-of-plenty-20261208-9",
-   "built": "2026-12-08T23:46:17Z",
-   "total_bytes": 54652545,
+   "tag": "bay-of-plenty-20261209-11",
+   "built": "2026-12-09T02:45:41Z",
+   "total_bytes": 54983445,
    "files": [
     {
      "name": "basemap.pmtiles",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/bay-of-plenty-20261208-9/basemap.pmtiles",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/bay-of-plenty-20261209-11/basemap.pmtiles",
      "bytes": 37750589
     },
     {
      "name": "tracks.geojson",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/bay-of-plenty-20261208-9/tracks.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/bay-of-plenty-20261209-11/tracks.geojson",
      "bytes": 8038397
     },
     {
      "name": "areas.geojson",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/bay-of-plenty-20261208-9/areas.geojson",
-     "bytes": 742428
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/bay-of-plenty-20261209-11/areas.geojson",
+     "bytes": 1073326
     },
     {
      "name": "map_info.json",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/bay-of-plenty-20261208-9/map_info.json",
-     "bytes": 809
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/bay-of-plenty-20261209-11/map_info.json",
+     "bytes": 811
     },
     {
      "name": "paths.geojson",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/bay-of-plenty-20261208-9/paths.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/bay-of-plenty-20261209-11/paths.geojson",
      "bytes": 8120322
     }
    ]
@@ -217,33 +217,33 @@
     178.65,
     -37.45
    ],
-   "tag": "gisborne-20261208-9",
-   "built": "2026-12-08T23:46:17Z",
-   "total_bytes": 33992105,
+   "tag": "gisborne-20261209-11",
+   "built": "2026-12-09T02:45:41Z",
+   "total_bytes": 33992106,
    "files": [
     {
      "name": "basemap.pmtiles",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/gisborne-20261208-9/basemap.pmtiles",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/gisborne-20261209-11/basemap.pmtiles",
      "bytes": 29662258
     },
     {
      "name": "tracks.geojson",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/gisborne-20261208-9/tracks.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/gisborne-20261209-11/tracks.geojson",
      "bytes": 1375666
     },
     {
      "name": "areas.geojson",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/gisborne-20261208-9/areas.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/gisborne-20261209-11/areas.geojson",
      "bytes": 469070
     },
     {
      "name": "map_info.json",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/gisborne-20261208-9/map_info.json",
-     "bytes": 781
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/gisborne-20261209-11/map_info.json",
+     "bytes": 782
     },
     {
      "name": "paths.geojson",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/gisborne-20261208-9/paths.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/gisborne-20261209-11/paths.geojson",
      "bytes": 2484330
     }
    ]
@@ -258,33 +258,33 @@
     176.35,
     -38.55
    ],
-   "tag": "central-plateau-20261209-9",
-   "built": "2026-12-08T23:46:17Z",
-   "total_bytes": 26371679,
+   "tag": "central-plateau-20261209-11",
+   "built": "2026-12-09T02:45:41Z",
+   "total_bytes": 26583057,
    "files": [
     {
      "name": "basemap.pmtiles",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/central-plateau-20261209-9/basemap.pmtiles",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/central-plateau-20261209-11/basemap.pmtiles",
      "bytes": 20933424
     },
     {
      "name": "tracks.geojson",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/central-plateau-20261209-9/tracks.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/central-plateau-20261209-11/tracks.geojson",
      "bytes": 2253793
     },
     {
      "name": "areas.geojson",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/central-plateau-20261209-9/areas.geojson",
-     "bytes": 479821
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/central-plateau-20261209-11/areas.geojson",
+     "bytes": 691198
     },
     {
      "name": "map_info.json",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/central-plateau-20261209-9/map_info.json",
-     "bytes": 789
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/central-plateau-20261209-11/map_info.json",
+     "bytes": 790
     },
     {
      "name": "paths.geojson",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/central-plateau-20261209-9/paths.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/central-plateau-20261209-11/paths.geojson",
      "bytes": 2703852
     }
    ]
@@ -299,33 +299,33 @@
     174.95,
     -38.7
    ],
-   "tag": "taranaki-20261209-9",
-   "built": "2026-12-08T23:46:17Z",
-   "total_bytes": 25981619,
+   "tag": "taranaki-20261209-11",
+   "built": "2026-12-09T02:45:41Z",
+   "total_bytes": 26253334,
    "files": [
     {
      "name": "basemap.pmtiles",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/taranaki-20261209-9/basemap.pmtiles",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/taranaki-20261209-11/basemap.pmtiles",
      "bytes": 22522473
     },
     {
      "name": "tracks.geojson",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/taranaki-20261209-9/tracks.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/taranaki-20261209-11/tracks.geojson",
      "bytes": 1804197
     },
     {
      "name": "areas.geojson",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/taranaki-20261209-9/areas.geojson",
-     "bytes": 453238
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/taranaki-20261209-11/areas.geojson",
+     "bytes": 724952
     },
     {
      "name": "map_info.json",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/taranaki-20261209-9/map_info.json",
-     "bytes": 765
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/taranaki-20261209-11/map_info.json",
+     "bytes": 766
     },
     {
      "name": "paths.geojson",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/taranaki-20261209-9/paths.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/taranaki-20261209-11/paths.geojson",
      "bytes": 1200946
     }
    ]
@@ -340,33 +340,33 @@
     178.05,
     -38.9
    ],
-   "tag": "hawkes-bay-20261209-9",
-   "built": "2026-12-08T23:46:17Z",
-   "total_bytes": 35964143,
+   "tag": "hawkes-bay-20261209-11",
+   "built": "2026-12-09T02:45:41Z",
+   "total_bytes": 36236852,
    "files": [
     {
      "name": "basemap.pmtiles",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/hawkes-bay-20261209-9/basemap.pmtiles",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/hawkes-bay-20261209-11/basemap.pmtiles",
      "bytes": 30450890
     },
     {
      "name": "tracks.geojson",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/hawkes-bay-20261209-9/tracks.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/hawkes-bay-20261209-11/tracks.geojson",
      "bytes": 2229016
     },
     {
      "name": "areas.geojson",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/hawkes-bay-20261209-9/areas.geojson",
-     "bytes": 378628
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/hawkes-bay-20261209-11/areas.geojson",
+     "bytes": 651336
     },
     {
      "name": "map_info.json",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/hawkes-bay-20261209-9/map_info.json",
-     "bytes": 754
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/hawkes-bay-20261209-11/map_info.json",
+     "bytes": 755
     },
     {
      "name": "paths.geojson",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/hawkes-bay-20261209-9/paths.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/hawkes-bay-20261209-11/paths.geojson",
      "bytes": 2904855
     }
    ]
@@ -381,33 +381,33 @@
     176.25,
     -39.55
    ],
-   "tag": "manawatu-whanganui-20261209-9",
-   "built": "2026-12-08T23:46:17Z",
-   "total_bytes": 38404266,
+   "tag": "manawatu-whanganui-20261209-11",
+   "built": "2026-12-09T02:45:41Z",
+   "total_bytes": 38708515,
    "files": [
     {
      "name": "basemap.pmtiles",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/manawatu-whanganui-20261209-9/basemap.pmtiles",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/manawatu-whanganui-20261209-11/basemap.pmtiles",
      "bytes": 31617219
     },
     {
      "name": "tracks.geojson",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/manawatu-whanganui-20261209-9/tracks.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/manawatu-whanganui-20261209-11/tracks.geojson",
      "bytes": 4209046
     },
     {
      "name": "areas.geojson",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/manawatu-whanganui-20261209-9/areas.geojson",
-     "bytes": 406858
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/manawatu-whanganui-20261209-11/areas.geojson",
+     "bytes": 711106
     },
     {
      "name": "map_info.json",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/manawatu-whanganui-20261209-9/map_info.json",
-     "bytes": 812
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/manawatu-whanganui-20261209-11/map_info.json",
+     "bytes": 813
     },
     {
      "name": "paths.geojson",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/manawatu-whanganui-20261209-9/paths.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/manawatu-whanganui-20261209-11/paths.geojson",
      "bytes": 2170331
     }
    ]
@@ -422,33 +422,33 @@
     176.4,
     -40.6
    ],
-   "tag": "wellington-20261209-9",
-   "built": "2026-12-08T23:46:17Z",
-   "total_bytes": 61616856,
+   "tag": "wellington-20261209-11",
+   "built": "2026-12-09T02:45:41Z",
+   "total_bytes": 61682453,
    "files": [
     {
      "name": "basemap.pmtiles",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/wellington-20261209-9/basemap.pmtiles",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/wellington-20261209-11/basemap.pmtiles",
      "bytes": 42072620
     },
     {
      "name": "tracks.geojson",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/wellington-20261209-9/tracks.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/wellington-20261209-11/tracks.geojson",
      "bytes": 10500781
     },
     {
      "name": "areas.geojson",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/wellington-20261209-9/areas.geojson",
-     "bytes": 569076
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/wellington-20261209-11/areas.geojson",
+     "bytes": 634672
     },
     {
      "name": "map_info.json",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/wellington-20261209-9/map_info.json",
-     "bytes": 788
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/wellington-20261209-11/map_info.json",
+     "bytes": 789
     },
     {
      "name": "paths.geojson",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/wellington-20261209-9/paths.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/wellington-20261209-11/paths.geojson",
      "bytes": 8473591
     }
    ]
@@ -463,33 +463,33 @@
     173.65,
     -40.45
    ],
-   "tag": "nelson-tasman-20261209-9",
-   "built": "2026-12-08T23:46:17Z",
-   "total_bytes": 51626560,
+   "tag": "nelson-tasman-20261209-11",
+   "built": "2026-12-09T02:45:41Z",
+   "total_bytes": 52104661,
    "files": [
     {
      "name": "basemap.pmtiles",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/nelson-tasman-20261209-9/basemap.pmtiles",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/nelson-tasman-20261209-11/basemap.pmtiles",
      "bytes": 35767518
     },
     {
      "name": "tracks.geojson",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/nelson-tasman-20261209-9/tracks.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/nelson-tasman-20261209-11/tracks.geojson",
      "bytes": 10103008
     },
     {
      "name": "areas.geojson",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/nelson-tasman-20261209-9/areas.geojson",
-     "bytes": 762720
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/nelson-tasman-20261209-11/areas.geojson",
+     "bytes": 1240819
     },
     {
      "name": "map_info.json",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/nelson-tasman-20261209-9/map_info.json",
-     "bytes": 793
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/nelson-tasman-20261209-11/map_info.json",
+     "bytes": 795
     },
     {
      "name": "paths.geojson",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/nelson-tasman-20261209-9/paths.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/nelson-tasman-20261209-11/paths.geojson",
      "bytes": 4992521
     }
    ]
@@ -504,33 +504,33 @@
     174.5,
     -40.75
    ],
-   "tag": "marlborough-20261209-9",
-   "built": "2026-12-08T23:46:17Z",
-   "total_bytes": 26717494,
+   "tag": "marlborough-20261209-11",
+   "built": "2026-12-09T02:45:41Z",
+   "total_bytes": 26978651,
    "files": [
     {
      "name": "basemap.pmtiles",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/marlborough-20261209-9/basemap.pmtiles",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/marlborough-20261209-11/basemap.pmtiles",
      "bytes": 20164588
     },
     {
      "name": "tracks.geojson",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/marlborough-20261209-9/tracks.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/marlborough-20261209-11/tracks.geojson",
      "bytes": 3562918
     },
     {
      "name": "areas.geojson",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/marlborough-20261209-9/areas.geojson",
-     "bytes": 770148
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/marlborough-20261209-11/areas.geojson",
+     "bytes": 1031303
     },
     {
      "name": "map_info.json",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/marlborough-20261209-9/map_info.json",
-     "bytes": 773
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/marlborough-20261209-11/map_info.json",
+     "bytes": 775
     },
     {
      "name": "paths.geojson",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/marlborough-20261209-9/paths.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/marlborough-20261209-11/paths.geojson",
      "bytes": 2219067
     }
    ]
@@ -545,33 +545,33 @@
     172.45,
     -41.1
    ],
-   "tag": "west-coast-20261209-9",
-   "built": "2026-12-08T23:46:17Z",
-   "total_bytes": 88498612,
+   "tag": "west-coast-20261209-11",
+   "built": "2026-12-09T02:45:41Z",
+   "total_bytes": 90853642,
    "files": [
     {
      "name": "basemap.pmtiles",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/west-coast-20261209-9/basemap.pmtiles",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/west-coast-20261209-11/basemap.pmtiles",
      "bytes": 74271073
     },
     {
      "name": "tracks.geojson",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/west-coast-20261209-9/tracks.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/west-coast-20261209-11/tracks.geojson",
      "bytes": 7411044
     },
     {
      "name": "areas.geojson",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/west-coast-20261209-9/areas.geojson",
-     "bytes": 1946757
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/west-coast-20261209-11/areas.geojson",
+     "bytes": 4301786
     },
     {
      "name": "map_info.json",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/west-coast-20261209-9/map_info.json",
-     "bytes": 791
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/west-coast-20261209-11/map_info.json",
+     "bytes": 792
     },
     {
      "name": "paths.geojson",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/west-coast-20261209-9/paths.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/west-coast-20261209-11/paths.geojson",
      "bytes": 4868947
     }
    ]
@@ -586,33 +586,33 @@
     173.95,
     -42.3
    ],
-   "tag": "canterbury-20261209-9",
-   "built": "2026-12-08T23:46:17Z",
-   "total_bytes": 126298078,
+   "tag": "canterbury-20261209-11",
+   "built": "2026-12-09T02:45:41Z",
+   "total_bytes": 128137871,
    "files": [
     {
      "name": "basemap.pmtiles",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/canterbury-20261209-9/basemap.pmtiles",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/canterbury-20261209-11/basemap.pmtiles",
      "bytes": 102245107
     },
     {
      "name": "tracks.geojson",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/canterbury-20261209-9/tracks.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/canterbury-20261209-11/tracks.geojson",
      "bytes": 11398786
     },
     {
      "name": "areas.geojson",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/canterbury-20261209-9/areas.geojson",
-     "bytes": 2495645
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/canterbury-20261209-11/areas.geojson",
+     "bytes": 4335437
     },
     {
      "name": "map_info.json",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/canterbury-20261209-9/map_info.json",
-     "bytes": 827
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/canterbury-20261209-11/map_info.json",
+     "bytes": 828
     },
     {
      "name": "paths.geojson",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/canterbury-20261209-9/paths.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/canterbury-20261209-11/paths.geojson",
      "bytes": 10157713
     }
    ]
@@ -627,33 +627,33 @@
     171.1,
     -44.3
    ],
-   "tag": "otago-20261209-9",
-   "built": "2026-12-08T23:46:17Z",
-   "total_bytes": 97263461,
+   "tag": "otago-20261209-11",
+   "built": "2026-12-09T02:45:41Z",
+   "total_bytes": 99289823,
    "files": [
     {
      "name": "basemap.pmtiles",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/otago-20261209-9/basemap.pmtiles",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/otago-20261209-11/basemap.pmtiles",
      "bytes": 72601271
     },
     {
      "name": "tracks.geojson",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/otago-20261209-9/tracks.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/otago-20261209-11/tracks.geojson",
      "bytes": 14140110
     },
     {
      "name": "areas.geojson",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/otago-20261209-9/areas.geojson",
-     "bytes": 1806589
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/otago-20261209-11/areas.geojson",
+     "bytes": 3832949
     },
     {
      "name": "map_info.json",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/otago-20261209-9/map_info.json",
-     "bytes": 766
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/otago-20261209-11/map_info.json",
+     "bytes": 768
     },
     {
      "name": "paths.geojson",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/otago-20261209-9/paths.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/otago-20261209-11/paths.geojson",
      "bytes": 8714725
     }
    ]
@@ -668,33 +668,33 @@
     169.2,
     -44.6
    ],
-   "tag": "southland-20261209-9",
-   "built": "2026-12-08T23:46:17Z",
-   "total_bytes": 83054351,
+   "tag": "southland-20261209-11",
+   "built": "2026-12-09T02:45:41Z",
+   "total_bytes": 85695660,
    "files": [
     {
      "name": "basemap.pmtiles",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/southland-20261209-9/basemap.pmtiles",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/southland-20261209-11/basemap.pmtiles",
      "bytes": 66250287
     },
     {
      "name": "tracks.geojson",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/southland-20261209-9/tracks.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/southland-20261209-11/tracks.geojson",
      "bytes": 10067930
     },
     {
      "name": "areas.geojson",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/southland-20261209-9/areas.geojson",
-     "bytes": 2099367
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/southland-20261209-11/areas.geojson",
+     "bytes": 4740675
     },
     {
      "name": "map_info.json",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/southland-20261209-9/map_info.json",
-     "bytes": 777
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/southland-20261209-11/map_info.json",
+     "bytes": 778
     },
     {
      "name": "paths.geojson",
-     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/southland-20261209-9/paths.geojson",
+     "url": "https://github.com/kpwithers/wild-time-maps/releases/download/southland-20261209-11/paths.geojson",
      "bytes": 4635990
     }
    ]
