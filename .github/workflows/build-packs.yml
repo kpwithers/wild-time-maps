@@ -120,7 +120,8 @@ jobs:
         run: |
           # osmium-tool (GPL-3) is only run here in CI; nothing of it ships in the packs.
           sudo apt-get install -y -qq osmium-tool
-          osmium extract -b "$BBOX" -s smart --overwrite new-zealand.osm.pbf -o region.osm.pbf
+          # Complete parks stored as boundary relations too, so outlines crossing the region edge stay whole.
+          osmium extract -b "$BBOX" -s smart -S types=multipolygon,boundary --overwrite new-zealand.osm.pbf -o region.osm.pbf
           ls -la region.osm.pbf
 
       - name: Named areas (OpenStreetMap)
